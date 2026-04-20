@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order Bell Luxuries premium shortbread. Choose The Discovery or The Collection and have it delivered nationally.">
+  <title>Order — Bell Luxuries</title>
+  <link rel="icon" href="img/BellLuxuries%20-%20Website_Favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="order">
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="nav-placeholder"></div>
+
+  <main id="main-content" class="order-page">
+
+    <!-- ── ORDER HEADER ──────────────────────── -->
+    <header class="order-header">
+      <div class="container">
+        <p class="overline order-header__overline">Place Your Order</p>
+        <h1 class="order-header__title">Select&nbsp;Your<br><em class="shimmer">Indulgence</em></h1>
+      </div>
+    </header>
+
+    <!-- ── STEP INDICATOR ────────────────────── -->
+    <div class="step-indicator-wrap">
+      <div class="container">
+        <div class="step-indicator" id="step-indicator" role="list" aria-label="Order steps">
+
+          <div class="step-indicator__item is-active" data-step-indicator="1" role="listitem">
+            <div class="step-indicator__num" aria-hidden="true">1</div>
+            <span class="step-indicator__label">Select</span>
+          </div>
+
+          <div class="step-indicator__connector" aria-hidden="true"></div>
+
+          <div class="step-indicator__item" data-step-indicator="2" role="listitem">
+            <div class="step-indicator__num" aria-hidden="true">2</div>
+            <span class="step-indicator__label">Details</span>
+          </div>
+
+          <div class="step-indicator__connector" aria-hidden="true"></div>
+
+          <div class="step-indicator__item" data-step-indicator="3" role="listitem">
+            <div class="step-indicator__num" aria-hidden="true">3</div>
+            <span class="step-indicator__label">Confirm</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ── ORDER LAYOUT ───────────────────────── -->
+    <div class="order-steps-header">
+      <div class="container">
+        <h2 class="order-step__title" id="step-title">Choose your box.</h2>
+        <p class="order-step__sub" id="step-sub">Select how many of each you'd like. Mix as you please.</p>
+      </div>
+    </div>
+
+    <div class="order-layout">
+      <div class="container">
+        <div class="order-layout__grid">
+
+          <!-- STEPS COLUMN -->
+          <div class="order-steps" id="order-steps">
+
+            <!-- ── STEP 1: SELECT ─────────────── -->
+            <section class="order-step" id="order-step-1" aria-labelledby="step-title">
+
+              <div class="order-products">
+
+                <div class="order-product" id="product-discovery" data-product="discovery">
+                  <div class="order-product__media">
+                    <img
+                      src="img/BellLuxuries%20-%20Wood_1%20-%206%20piece%20collection%20on%20board.jpg"
+                      alt="The Discovery — six-piece shortbread collection"
+                      class="order-product__img"
+                    >
+                  </div>
+                  <div class="order-product__info">
+                    <p class="order-product__eyebrow">6 Pieces &mdash; One of Each</p>
+                    <h3 class="order-product__name">The Discovery</h3>
+                    <p class="order-product__price">R125 <span>per box</span></p>
+                    <p class="order-product__desc">All six flavour expressions in one beautifully presented box.</p>
+                  </div>
+                  <div class="order-product__controls">
+                    <div class="qty-control" role="group" aria-label="Quantity for The Discovery">
+                      <button class="qty-control__btn" data-action="dec" data-product="discovery" aria-label="Decrease Discovery quantity">&#8722;</button>
+                      <span class="qty-control__count" id="qty-discovery" aria-live="polite" aria-atomic="true">0</span>
+                      <button class="qty-control__btn" data-action="inc" data-product="discovery" aria-label="Increase Discovery quantity">&#43;</button>
+                    </div>
+                    <p class="order-product__line-total" id="total-discovery">R0</p>
+                  </div>
+                </div>
+
+                <div class="order-product" id="product-collection" data-product="collection">
+                  <div class="order-product__media">
+                    <img
+                      src="img/BellLuxuries%20-%20Box_12-pack%20box%20Mockup.png"
+                      alt="The Collection — twelve-piece shortbread box"
+                      class="order-product__img"
+                    >
+                  </div>
+                  <div class="order-product__info">
+                    <div class="order-product__badge">Most Popular</div>
+                    <p class="order-product__eyebrow">12 Pieces &mdash; Two of Each</p>
+                    <h3 class="order-product__name">The Collection</h3>
+                    <p class="order-product__price">R199 <span>per box</span></p>
+                    <p class="order-product__desc">The complete expression, gift-boxed and ready to impress.</p>
+                  </div>
+                  <div class="order-product__controls">
+                    <div class="qty-control" role="group" aria-label="Quantity for The Collection">
+                      <button class="qty-control__btn" data-action="dec" data-product="collection" aria-label="Decrease Collection quantity">&#8722;</button>
+                      <span class="qty-control__count" id="qty-collection" aria-live="polite" aria-atomic="true">0</span>
+                      <button class="qty-control__btn" data-action="inc" data-product="collection" aria-label="Increase Collection quantity">&#43;</button>
+                    </div>
+                    <p class="order-product__line-total" id="total-collection">R0</p>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Free delivery unlock banner -->
+              <div class="delivery-unlock" id="delivery-unlock" aria-live="polite">
+                <span class="delivery-unlock__icon" aria-hidden="true">&#10003;</span>
+                <p><strong>Free delivery unlocked</strong> — your order qualifies for free delivery in Gauteng.</p>
+              </div>
+
+              <div class="order-step__actions order-step__actions--right">
+                <button class="btn-gold" id="step1-next" disabled aria-disabled="true">
+                  Continue to Details &rarr;
+                </button>
+              </div>
+
+            </section>
+
+            <!-- ── STEP 2: DETAILS ────────────── -->
+            <section class="order-step order-step--hidden" id="order-step-2" aria-labelledby="step-title">
+
+              <form class="order-form" id="order-form-details" novalidate>
+
+                <div class="order-form__row">
+                  <div class="form-group">
+                    <label class="form-label" for="first-name">First Name <span class="required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="text" id="first-name" name="first_name" autocomplete="given-name" required placeholder="e.g. Sarah">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="last-name">Last Name <span class="required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="text" id="last-name" name="last_name" autocomplete="family-name" required placeholder="e.g. Mitchell">
+                  </div>
+                </div>
+
+                <div class="order-form__row">
+                  <div class="form-group">
+                    <label class="form-label" for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="phone">Phone Number <span class="required" aria-hidden="true">*</span></label>
+                    <input class="form-input" type="tel" id="phone" name="phone" autocomplete="tel" required placeholder="e.g. 082 000 0000">
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="address">Delivery Address <span class="required" aria-hidden="true">*</span></label>
+                  <textarea class="form-textarea" id="address" name="address" autocomplete="street-address" required rows="3" placeholder="Street address, suburb, city, postal code"></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="notes">Order Notes <span class="form-label__optional">(optional)</span></label>
+                  <textarea class="form-textarea" id="notes" name="notes" rows="2" placeholder="Gift message, special instructions, anything we should know…"></textarea>
+                </div>
+
+              </form>
+
+              <div class="order-step__actions">
+                <button class="btn-ghost" id="step2-back">&larr; Back</button>
+                <button class="btn-gold" id="step2-next">Review Order &rarr;</button>
+              </div>
+
+            </section>
+
+            <!-- ── STEP 3: CONFIRM ────────────── -->
+            <section class="order-step order-step--hidden" id="order-step-3" aria-labelledby="step-title">
+
+              <!-- Confirmation summary -->
+              <div class="confirm-summary" id="confirm-summary">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Payment placeholder -->
+              <div class="payment-placeholder">
+                <div class="payment-placeholder__header">
+                  <p class="overline">Payment</p>
+                  <h3 class="payment-placeholder__title">Secure Checkout</h3>
+                  <p class="payment-placeholder__note">Payment is processed securely. Your card details are never stored by us.</p>
+                </div>
+                <div class="payment-placeholder__fields">
+                  <div class="form-group">
+                    <label class="form-label" for="card-name">Name on Card</label>
+                    <input class="form-input" type="text" id="card-name" name="card_name" autocomplete="cc-name" placeholder="As it appears on your card">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="card-number">Card Number</label>
+                    <input class="form-input" type="text" id="card-number" name="card_number" autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="19">
+                  </div>
+                  <div class="order-form__row">
+                    <div class="form-group">
+                      <label class="form-label" for="card-expiry">Expiry Date</label>
+                      <input class="form-input" type="text" id="card-expiry" name="card_expiry" autocomplete="cc-exp" placeholder="MM / YY" maxlength="7">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="card-cvv">CVV</label>
+                      <input class="form-input" type="text" id="card-cvv" name="card_cvv" autocomplete="cc-csc" placeholder="000" maxlength="4">
+                    </div>
+                  </div>
+                </div>
+                <p class="payment-placeholder__disclaimer">
+                  <em>Payment integration is configured on your hosting platform. This form will be replaced with your live payment gateway.</em>
+                </p>
+              </div>
+
+              <div class="order-step__actions order-step__actions--column">
+                <button class="btn-gold btn--full" id="place-order-btn">
+                  Place Order &mdash; <span id="confirm-total">R0</span>
+                </button>
+                <p class="order-whatsapp-alt">
+                  Prefer to order via WhatsApp?
+                  <a href="#" id="whatsapp-order-btn" class="order-whatsapp-alt__link">Send us a message instead &rarr;</a>
+                </p>
+              </div>
+
+              <div class="order-step__actions order-step__actions--back">
+                <button class="btn-ghost" id="step3-back">&larr; Back to Details</button>
+              </div>
+
+            </section>
+
+          </div>
+
+          <!-- SUMMARY SIDEBAR -->
+          <aside class="order-summary-sidebar" id="order-summary" aria-label="Order summary" aria-live="polite">
+            <div class="order-summary-sidebar__inner">
+              <h3 class="order-summary-sidebar__title">Your Order</h3>
+
+              <div class="order-summary-sidebar__lines" id="summary-lines">
+                <p class="order-summary-sidebar__empty">No items selected yet.</p>
+              </div>
+
+              <div class="order-summary-sidebar__totals">
+                <div class="order-summary-sidebar__row">
+                  <span>Subtotal</span>
+                  <span id="summary-subtotal" class="order-summary-sidebar__value">R0</span>
+                </div>
+                <div class="order-summary-sidebar__row order-summary-sidebar__row--delivery">
+                  <span>Delivery</span>
+                  <span id="summary-delivery" class="order-summary-sidebar__value order-summary-sidebar__value--muted">Calculated at checkout</span>
+                </div>
+              </div>
+
+              <div class="delivery-progress-wrap" id="delivery-progress-wrap">
+                <p class="delivery-progress__label">
+                  Add <strong id="units-needed">10</strong> more unit<span id="units-plural">s</span> for free Gauteng delivery
+                </p>
+                <div class="delivery-progress" role="progressbar" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0" id="delivery-progress">
+                  <div class="delivery-progress__fill" id="delivery-fill" style="width: 0%"></div>
+                </div>
+              </div>
+
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- WhatsApp banner for corporate/large orders -->
+    <div class="order-whatsapp-banner section--sm">
+      <div class="container">
+        <div class="order-whatsapp-banner__inner">
+          <div>
+            <p class="order-whatsapp-banner__label">Corporate or large order?</p>
+            <p class="order-whatsapp-banner__desc">For 20+ boxes, custom presentation, or invoice requirements — get in touch directly.</p>
+          </div>
+          <a href="https://wa.me/27764142059" class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="main.js"></script>
+</body>
+</html>

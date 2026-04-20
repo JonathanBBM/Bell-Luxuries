@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lock in 15% off every Bell Luxuries order. Available now — this offer disappears when you leave this page.">
+  <title>A Special Offer — Bell Luxuries</title>
+  <link rel="icon" href="img/BellLuxuries%20-%20Website_Favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="subscribe">
+
+  <a href="#main-content" class="skip-link">Skip to content</a>
+  <div id="nav-placeholder"></div>
+
+  <main id="main-content" class="subscribe-page">
+
+    <!-- ── UPSELL HERO ────────────────────────── -->
+    <div class="page-hero page-hero--subscribe">
+      <div class="page-hero__bg" data-parallax data-parallax-scale="1.08" style="background-image: url('img/BellLuxuries%20-%20Box_12-pack%20box%20Mockup.png')"></div>
+      <div class="page-hero__veil"></div>
+      <div class="container">
+        <div class="page-hero__content page-hero__content--subscribe">
+          <div class="sub-hero-card reveal">
+            <div class="sub-hero-card__glow" aria-hidden="true"></div>
+            <p class="overline sub-hero-card__overline reveal">One-Time Offer</p>
+            <h1 class="page-hero__title sub-hero-card__title reveal reveal--delay-1">Lock in 15% off.<br><em class="shimmer">Forever.</em></h1>
+            <p class="page-hero__sub sub-hero-card__sub reveal reveal--delay-2">This offer only exists on this page. Once you leave, it's gone.</p>
+            <div class="sub-hero-card__meta reveal reveal--delay-3" aria-label="Offer highlights">
+              <span>Applies to the order you just placed</span>
+              <span>15% off every repeat order</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── OFFER PANEL ────────────────────────── -->
+    <div class="sub-offer section--sm">
+      <div class="container">
+        <div class="sub-offer__grid">
+
+          <!-- Left: offer details -->
+          <div class="sub-offer__details">
+
+            <!-- Savings on current order -->
+            <div class="sub-savings reveal">
+              <p class="sub-savings__label">Saved on your order today</p>
+              <p class="sub-savings__amount" id="savings-today">R&mdash;</p>
+              <p class="sub-savings__note" id="savings-note">Subscribe and this discount applies to the order you just placed.</p>
+            </div>
+
+            <!-- What you get -->
+            <div class="sub-benefits reveal reveal--delay-1">
+              <p class="sub-section-label">What you get</p>
+              <ul class="sub-benefits__list">
+                <li class="sub-benefits__item">
+                  <span class="sub-benefits__icon" aria-hidden="true">&#10003;</span>
+                  <span><strong>15% off every order,</strong> locked in at today's price — forever.</span>
+                </li>
+                <li class="sub-benefits__item">
+                  <span class="sub-benefits__icon" aria-hidden="true">&#10003;</span>
+                  <span><strong>Free delivery</strong> when you order 5 or more boxes per delivery.</span>
+                </li>
+                <li class="sub-benefits__item">
+                  <span class="sub-benefits__icon" aria-hidden="true">&#10003;</span>
+                  <span><strong>Cancel any time</strong> after your 3rd order — no questions asked.</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Frequency selector -->
+            <div class="sub-config reveal reveal--delay-2">
+              <p class="sub-section-label">How often?</p>
+              <div class="sub-freq" role="group" aria-label="Delivery frequency">
+                <label class="sub-freq__option">
+                  <input type="radio" name="frequency" value="monthly" checked class="sub-freq__input">
+                  <span class="sub-freq__label">
+                    <span class="sub-freq__name">Monthly</span>
+                    <span class="sub-freq__desc">One delivery per month</span>
+                  </span>
+                </label>
+                <label class="sub-freq__option">
+                  <input type="radio" name="frequency" value="biweekly" class="sub-freq__input">
+                  <span class="sub-freq__label">
+                    <span class="sub-freq__name">Bi-weekly</span>
+                    <span class="sub-freq__desc">Every two weeks</span>
+                  </span>
+                </label>
+              </div>
+
+              <div class="sub-qty-row">
+                <div>
+                  <p class="sub-section-label">Boxes per delivery</p>
+                  <p class="sub-qty-hint" id="qty-hint">5+ boxes unlocks free delivery</p>
+                </div>
+                <div class="sub-qty-controls">
+                  <div class="qty-control" role="group" aria-label="Subscription quantity">
+                    <button class="qty-control__btn" id="sub-qty-dec" aria-label="Decrease quantity">&#8722;</button>
+                    <span class="qty-control__count" id="sub-qty" aria-live="polite">1</span>
+                    <button class="qty-control__btn" id="sub-qty-inc" aria-label="Increase quantity">&#43;</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right: summary card -->
+          <div class="sub-summary reveal">
+            <div class="sub-summary__inner">
+              <div class="sub-summary__glow" aria-hidden="true"></div>
+
+              <img
+                src="img/BellLuxuries%20-%20Logo_Badge.png"
+                alt="Bell Luxuries crest"
+                class="sub-summary__badge"
+                width="48"
+                height="48"
+              >
+
+              <p class="sub-section-label sub-summary__label">Your subscription</p>
+
+              <div class="sub-summary__rows">
+                <div class="sub-summary__row">
+                  <span>Frequency</span>
+                  <strong id="sub-display-freq">Monthly</strong>
+                </div>
+                <div class="sub-summary__row">
+                  <span>Boxes per delivery</span>
+                  <strong id="sub-display-qty">1</strong>
+                </div>
+                <div class="sub-summary__row">
+                  <span>Price per delivery</span>
+                  <strong id="sub-display-price">—</strong>
+                </div>
+                <div class="sub-summary__row sub-summary__row--highlight">
+                  <span>Your discount</span>
+                  <strong class="sub-summary__discount">15% off always</strong>
+                </div>
+                <div class="sub-summary__row" id="sub-delivery-row" style="display:none">
+                  <span>Delivery</span>
+                  <strong class="sub-summary__free">Free</strong>
+                </div>
+              </div>
+
+              <div class="sub-summary__savings">
+                <p class="sub-summary__savings-label">You save per delivery</p>
+                <p class="sub-summary__savings-amount" id="sub-savings-per-delivery">—</p>
+              </div>
+
+              <div class="sub-summary__min">
+                <p>Minimum 3 deliveries, then cancel anytime.</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- CTAs -->
+        <div class="sub-ctas reveal">
+          <button class="btn-gold sub-ctas__accept" id="sub-accept-btn">
+            Yes &mdash; lock in my 15% discount
+          </button>
+          <button class="btn-ghost sub-ctas__decline" id="sub-decline-btn">
+            No thanks, I'll pay full price next time
+          </button>
+        </div>
+
+        <p class="sub-guarantee">
+          Your subscription starts after your current order is delivered. Cancel after 3 deliveries — no questions, no hassle.
+        </p>
+
+      </div>
+    </div>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="main.js"></script>
+</body>
+</html>
